@@ -1,0 +1,14 @@
+[
+  {
+    "id": "scoop",
+    "name": "Scoop",
+    "filename": "scoop-render6.glb",
+    "bytes": 140845920
+  },
+  {
+    "id": "scoop-render-white",
+    "name": "scoop render white",
+    "filename": "scoop-render-white.glb",
+    "bytes": 118321460
+  }
+]
