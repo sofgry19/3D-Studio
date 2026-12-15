@@ -1,0 +1,40 @@
+{
+  "id": "scoop",
+  "name": "Scoop",
+  "filename": "scoop-render6.glb",
+  "bytes": 140845920,
+  "parts": [
+    {
+      "file": "part-001.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-002.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-003.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-004.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-005.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-006.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-007.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-008.bin",
+      "bytes": 845920
+    }
+  ]
+}
