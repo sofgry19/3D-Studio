@@ -1,0 +1,32 @@
+{
+  "id": "scoop-render-white",
+  "name": "scoop render white",
+  "filename": "scoop-render-white.glb",
+  "bytes": 118321460,
+  "parts": [
+    {
+      "file": "part-001.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-002.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-003.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-004.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-005.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-006.bin",
+      "bytes": 18321460
+    }
+  ]
+}
