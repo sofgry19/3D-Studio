@@ -1,0 +1,32 @@
+{
+  "id": "scoop-profile-white",
+  "name": "Scoop Profile-White",
+  "filename": "scoop-render-ivory.glb",
+  "bytes": 117186364,
+  "parts": [
+    {
+      "file": "part-001.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-002.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-003.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-004.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-005.bin",
+      "bytes": 20000000
+    },
+    {
+      "file": "part-006.bin",
+      "bytes": 17186364
+    }
+  ]
+}
