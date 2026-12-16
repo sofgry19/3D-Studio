@@ -10,5 +10,11 @@
     "name": "scoop render white",
     "filename": "scoop-render-white.glb",
     "bytes": 118321460
+  },
+  {
+    "id": "scoop-profile-white",
+    "name": "Scoop Profile-White",
+    "filename": "scoop-render-ivory.glb",
+    "bytes": 117186364
   }
 ]
